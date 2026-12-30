@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T21:07:15Z",
+  "updated": "2026-12-30T21:53:54Z",
   "bundle_id": 131822,
   "products": [
     {
@@ -22,8 +22,8 @@
       "price": 85.0,
       "image": "https://grizzlyherb.co/wp-content/uploads/2026/12/frosted-grape-smalls-grizzly-herb.webp",
       "inStock": true,
-      "rating": 4.52,
-      "reviews": 23,
+      "rating": 4.54,
+      "reviews": 24,
       "isNew": false
     },
     {
@@ -54,10 +54,10 @@
     {
       "pid": 148701,
       "vid": 148706,
-      "name": "Black Tuna",
-      "meta": "Indica \u00b7 AAA+",
+      "name": "MKU",
+      "meta": "Indica",
       "price": 85.0,
-      "image": "https://grizzlyherb.co/wp-content/uploads/2026/12/black-tuna-smalls-grizzly-herb.webp",
+      "image": "https://grizzlyherb.co/wp-content/uploads/2025/06/mku.jpg",
       "inStock": true,
       "rating": 4.81,
       "reviews": 47,
